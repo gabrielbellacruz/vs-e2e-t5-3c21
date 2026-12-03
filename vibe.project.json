@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "project": {
-    "name": "Meu App",
-    "slug": "vibe-app",
-    "area": "geral"
+    "name": "Painel E2E T5",
+    "slug": "vs-e2e-t5-3c21",
+    "area": "e2e"
   },
   "apps": {
-    "dev": "vibe-app-dev",
-    "staging": "vibe-app-stg",
-    "prod": "vibe-app"
+    "dev": "vs-e2e-t5-3c21-dev",
+    "staging": "vs-e2e-t5-3c21-stg",
+    "prod": "vs-e2e-t5-3c21"
   },
   "style": {
     "theme": "databricks",
